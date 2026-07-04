@@ -433,3 +433,224 @@ class ReservaService {
 ### Resumo da resposta
 
 Os erros mais prováveis nesse cenário são: **misturar livro com exemplar**, **guardar regras derivadas como atributos fixos** e **delegar regras de negócio à infraestrutura**. O modelo saudável separa **quem** (usuário), **o quê** (exemplar), **o evento** (reserva/empréstimo) e **as regras** (prazo, limite de atrasos) em conceitos distintos com comportamento próprio.
+
+---
+
+## Conteúdo Extra da Aula e do Exercício
+
+### Pergunta
+
+Respondendo a uma questão: digamos que os valores são textos, existe uma validação simples como lowercase ou uppercase. Nesse caso, mesmo se tratando apenas de uma sequência de estados que podem variar, caso não exista uma regra de transição, nesse caso se aplicaria VO? Ou apenas enum? E se existisse regra de transição, como melhor ficaria nesse caso?
+
+### Resposta
+
+Depende menos do **formato** (texto, lowercase, etc.) e mais do que você quer **proteger** e **onde a regra vive**.
+
+#### Cenário 1: só validação de formato, sem regra de transição
+
+**Exemplo:** status pode ser `criado`, `pago`, `enviado` — sempre lowercase, conjunto fechado, qualquer transição é aceita no código.
+
+```text
+// qualquer mudança é permitida
+pedido.status = "pago"
+pedido.status = "enviado"
+pedido.status = "criado"  // volta sem problema
+```
+
+**Nesse caso: enum (ou enum + validação na borda) costuma bastar.**
+
+Por quê:
+- Não há regra de negócio sobre *como* mudar
+- Só precisa garantir que o valor é um dos permitidos
+- Lowercase é regra de **formato**, não de domínio rico
+
+**Opção A — Enum simples (mais comum):**
+```text
+enum StatusPedido {
+    CRIADO,
+    PAGO,
+    ENVIADO
+}
+```
+
+**Opção B — VO fino só para validar formato:**
+```text
+class StatusPedido {
+    valor: string  // sempre lowercase, só valores permitidos
+
+    criar(texto: string): StatusPedido
+    // rejeita "PAGO", "invalido", etc.
+}
+```
+
+O VO aqui funciona como **tipo seguro** — não como modelagem rica. É um "enum com validação extra".
+
+**Quando o VO fino vale a pena mesmo sem transição:**
+- Valor vem de API/banco como string e você quer **uma única porta de entrada**
+- Regra de formato não é trivial (trim, normalização, alias)
+- Mesmo conjunto fechado, mas persistido como texto e você quer evitar `status == "pago"` espalhado
+
+**Quando enum basta:**
+- Conjunto fixo e estável
+- Validação é só "está na lista?"
+- Ninguém vai colocar lógica em cima do status tão cedo
+
+**Resumo cenário 1:** sem regra de transição → **prefira enum**. Use VO fino só se a validação/normalização de texto for importante ou se strings externas entram no sistema.
+
+---
+
+#### Cenário 2: existe regra de transição
+
+**Exemplo:**
+- `criado` → pode ir para `pago` ou `cancelado`
+- `pago` → só pode ir para `enviado`
+- `enviado` → terminal (não volta)
+- `cancelado` → terminal
+
+Aqui **enum sozinho deixa de ser suficiente**, porque a regra não é "qual valor é válido", e sim **"de qual para qual"**.
+
+**Opção recomendada: Value Object de estado com transição**
+
+```text
+class StatusPedido {
+    valor: "criado" | "pago" | "enviado" | "cancelado"
+
+    podeTransicionarPara(proximo: StatusPedido): boolean
+    transicionarPara(proximo: StatusPedido): StatusPedido
+}
+```
+
+Uso:
+```text
+status = status.transicionarPara(StatusPedido.pago())
+// lança erro se transição inválida
+```
+
+A validação lowercase fica no factory (`criar` / `fromString`). As transições ficam no próprio tipo.
+
+**VO + mapa de transições (quando há vários estados):**
+
+```text
+class StatusPedido {
+    private valor: string
+
+    private static TRANSICOES = {
+        criado:    ["pago", "cancelado"],
+        pago:      ["enviado"],
+        enviado:   [],
+        cancelado: []
+    }
+
+    podeTransicionarPara(proximo: StatusPedido): boolean
+    transicionarPara(proximo: StatusPedido): StatusPedido
+}
+```
+
+Vantagens:
+- Regras em um lugar
+- Fácil de testar
+- Fácil de mostrar para especialista ("de criado posso ir para...")
+
+**Cada estado com comportamento próprio (quando regras mudam conforme o estado):**
+
+```text
+interface StatusPedido {
+    podePagar(): boolean
+    podeCancelar(): boolean
+    pagar(): StatusPedido
+    cancelar(): StatusPedido
+}
+
+class Criado implements StatusPedido { ... }
+class Pago implements StatusPedido { ... }
+```
+
+Use quando cada estado tem ações diferentes e muitos `if (status == X)` pelo código. Para sequência simples de estados, **VO + mapa de transições** costuma ser o melhor custo/benefício.
+
+---
+
+#### Comparando os dois cenários
+
+| Aspecto | Sem regra de transição | Com regra de transição |
+|---------|------------------------|-------------------------|
+| **Enum** | ✅ Boa escolha | ⚠️ Insuficiente sozinho |
+| **VO fino** | ✅ Opcional (validação) | ✅ Boa escolha |
+| **VO + transições** | Over-engineering | ✅ Recomendado |
+| **State pattern** | Over-engineering | ✅ Se regras por estado forem grandes |
+
+---
+
+#### Sobre "sequência de estados que podem variar"
+
+Se **os estados podem variar** (negócio adiciona novos com frequência):
+
+- **Enum rígido** vira problema — cada estado novo exige mudança de código em vários pontos
+- **VO com conjunto configurável** ou catálogo de domínio pode ser melhor
+
+```text
+class StatusPedido {
+    codigo: string  // validado contra catálogo
+    // transições vêm de configuração ou tabela de domínio
+}
+```
+
+Se a sequência é **fixa e conhecida** (`criado → pago → enviado`), enum ou VO fechado funcionam bem.
+
+---
+
+#### Regra prática
+
+```
+Validação só de texto (lowercase, lista fechada)
++ sem regra de transição
+→ ENUM (ou VO fino se strings externas preocupam)
+
+Validação de texto
++ regra de transição
+→ VALUE OBJECT com transicionarPara() / podeTransicionarPara()
+
+Regra de transição + comportamento diferente por estado
+→ VO com mapa de transições, ou State pattern se crescer
+```
+
+---
+
+#### Exemplo aplicado — biblioteca (exercício da aula)
+
+| Conceito | Escolha | Por quê |
+|----------|---------|---------|
+| `StatusExemplar` (disponível/reservado/emprestado) | **Value Object** | Afeta regras de reserva e empréstimo |
+| `TipoNotificacao` (email/sms) | **Enum** | Só canal de entrega |
+| `PrazoReserva` (3 dias) | **Value Object** | Tem cálculo de expiração |
+| `CategoriaUsuario` (normal/professor) | **Value Object** | Professor tem prazo diferente — há regra |
+
+**Sem transição modelada** (só registrar):
+```text
+enum StatusExemplar { DISPONIVEL, RESERVADO, EMPRESTADO }
+```
+Aceitável se qualquer mudança é feita por serviço externo sem invariante clara.
+
+**Com transição** (regra real):
+```text
+disponivel → reservado → emprestado → disponivel
+reservado → disponivel (expirou)
+```
+
+Aqui **VO com transições**:
+```text
+class StatusExemplar {
+    transicionarPara(proximo): StatusExemplar
+}
+```
+
+A entidade `Exemplar` ou `Reserva` chama essa transição — não seta string direto.
+
+---
+
+#### Resumo
+
+1. **Só texto validado, sem regra de mudança** → **enum** (VO fino só se quiser blindagem contra strings inválidas).
+2. **Com regra de transição** → **não use enum sozinho**; use **VO** que encapsula transições.
+3. **Transição simples** → VO + mapa de estados permitidos.
+4. **Muito comportamento por estado** → State pattern.
+5. **Estados que mudam com frequência no negócio** → evite enum fixo; pense em catálogo configurável.

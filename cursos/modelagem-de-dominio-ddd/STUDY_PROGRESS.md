@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 5% (6/129 lessons) |
-| **Current Topic** | Module 1 — Modeling Mindset |
-| **Current Lesson** | Common Modeling Mistakes |
+| **Overall Progress** | 5% (7/129 lessons) |
+| **Current Topic** | Module 2 — Knowledge Crunching |
+| **Current Lesson** | What is Knowledge Crunching |
 | **Last Update** | 2026-07-04 |
 
 ---
@@ -27,9 +27,9 @@
 - [x] Explicit vs Implicit Knowledge
 - [x] How Experts See the Business
 - [x] Model Evolution Cycle
-- [ ] Common Modeling Mistakes
+- [x] Common Modeling Mistakes
 
-**Status:** 86% (6/7 lessons)
+**Status:** 100% (7/7 lessons) ✅ Module completed
 
 ### Module 2 — Knowledge Crunching
 
@@ -246,21 +246,22 @@
 | 2026-07-03 | Module 1 — Modeling Mindset | Explicit vs Implicit Knowledge | ✅ Completed | Completed during the current study session |
 | 2026-07-03 | Module 1 — Modeling Mindset | How Experts See the Business | ✅ Completed | Completed during the current study session |
 | 2026-07-04 | Module 1 — Modeling Mindset | Model Evolution Cycle | ✅ Completed | Completed during the current study session |
+| 2026-07-04 | Module 1 — Modeling Mindset | Common Modeling Mistakes | ✅ Completed | Lesson snapshot saved with exercise answer and extra content |
 
 ---
 
 ## Next Lesson
 
-- Topic: Module 1 — Modeling Mindset
-- Lesson: Common Modeling Mistakes
-- Objective: Avoid typical modeling pitfalls.
+- Topic: Module 2 — Knowledge Crunching
+- Lesson: What is Knowledge Crunching
+- Objective: Understand the overall Knowledge Crunching process.
 
 | Property | Value |
 |----------|-------|
-| **Topic** | Module 1 — Modeling Mindset |
-| **Lesson** | Model Evolution Cycle |
+| **Topic** | Module 2 — Knowledge Crunching |
+| **Lesson** | What is Knowledge Crunching |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | How Experts See the Business |
+| **Prerequisites** | Common Modeling Mistakes |
 
 ---
 
@@ -279,11 +280,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin with Module 1 - Domain Fundamentals lesson
-2. **First Week:** Complete Module 1 (Modeling Mindset) - 7 lessons total
-3. **Second Week:** Move to Module 2 (Knowledge Crunching) - 8 lessons total
-4. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
-5. **Practice:** Keep notes on discovered concepts and domain terminology
+1. **Immediately:** Begin Module 2 — What is Knowledge Crunching lesson
+2. **Current focus:** Complete Module 2 (Knowledge Crunching) — 8 lessons total
+3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
+4. **Practice:** Keep notes on discovered concepts and domain terminology
+5. **Milestone:** Module 1 (Modeling Mindset) completed — 7/7 lessons ✅
 
 ---
 

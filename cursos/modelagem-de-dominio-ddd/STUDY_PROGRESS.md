@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 5% (7/129 lessons) |
+| **Overall Progress** | 6% (8/129 lessons) |
 | **Current Topic** | Module 2 — Knowledge Crunching |
-| **Current Lesson** | What is Knowledge Crunching |
+| **Current Lesson** | Conducting Interviews |
 | **Last Update** | 2026-07-04 |
 
 ---
@@ -33,7 +33,7 @@
 
 ### Module 2 — Knowledge Crunching
 
-- [ ] What is Knowledge Crunching
+- [x] What is Knowledge Crunching
 - [ ] Conducting Interviews
 - [ ] Asking the Right Questions
 - [ ] Discovering Concepts
@@ -42,7 +42,7 @@
 - [ ] Refining Concepts
 - [ ] Validating the Model
 
-**Status:** 0% (0/8 lessons)
+**Status:** 12% (1/8 lessons)
 
 ### Module 3 — Concept Analysis
 
@@ -247,21 +247,22 @@
 | 2026-07-03 | Module 1 — Modeling Mindset | How Experts See the Business | ✅ Completed | Completed during the current study session |
 | 2026-07-04 | Module 1 — Modeling Mindset | Model Evolution Cycle | ✅ Completed | Completed during the current study session |
 | 2026-07-04 | Module 1 — Modeling Mindset | Common Modeling Mistakes | ✅ Completed | Lesson snapshot saved with exercise answer and extra content |
+| 2026-07-04 | Module 2 — Knowledge Crunching | What is Knowledge Crunching | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 2 — Knowledge Crunching
-- Lesson: What is Knowledge Crunching
-- Objective: Understand the overall Knowledge Crunching process.
+- Lesson: Conducting Interviews
+- Objective: Plan and run interviews that surface meaningful domain knowledge.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 2 — Knowledge Crunching |
-| **Lesson** | What is Knowledge Crunching |
+| **Lesson** | Conducting Interviews |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Common Modeling Mistakes |
+| **Prerequisites** | What is Knowledge Crunching |
 
 ---
 
@@ -280,8 +281,8 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 2 — What is Knowledge Crunching lesson
-2. **Current focus:** Complete Module 2 (Knowledge Crunching) — 8 lessons total
+1. **Immediately:** Begin Module 2 — Conducting Interviews lesson
+2. **Current focus:** Complete Module 2 (Knowledge Crunching) — 7 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Keep notes on discovered concepts and domain terminology
 5. **Milestone:** Module 1 (Modeling Mindset) completed — 7/7 lessons ✅

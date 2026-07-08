@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 22% (29/129 lessons) |
+| **Overall Progress** | 23% (30/129 lessons) |
 | **Current Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Current Lesson** | Low Coupling |
+| **Current Lesson** | High Cohesion |
 | **Last Update** | 2026-07-08 |
 
 ---
@@ -65,7 +65,7 @@
 - [x] CRC Cards
 - [x] Responsibility-Driven Design
 - [x] Information Expert
-- [ ] Low Coupling
+- [x] Low Coupling
 - [ ] High Cohesion
 - [ ] Creator Pattern
 - [ ] Controller Pattern
@@ -74,7 +74,7 @@
 - [ ] Indirection
 - [ ] Protected Variations
 
-**Status:** 33% (4/12 lessons)
+**Status:** 42% (5/12 lessons)
 
 ### Module 5 — Discovering Domain Objects
 
@@ -269,21 +269,22 @@
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | CRC Cards | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Responsibility-Driven Design | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Information Expert | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Low Coupling | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 4 — Object-Oriented Analysis (OOA)
-- Lesson: Low Coupling
-- Objective: Identify and lower coupling in designs.
+- Lesson: High Cohesion
+- Objective: Increase cohesion in modeled classes.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Lesson** | Low Coupling |
+| **Lesson** | High Cohesion |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Information Expert |
+| **Prerequisites** | Low Coupling |
 
 ---
 
@@ -302,8 +303,8 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 4 — Low Coupling lesson
-2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 8 lessons remaining
+1. **Immediately:** Begin Module 4 — High Cohesion lesson
+2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 7 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Map relationships between core concepts from your glossary
 5. **Milestone:** Module 3 completed — 10/10 lessons ✅

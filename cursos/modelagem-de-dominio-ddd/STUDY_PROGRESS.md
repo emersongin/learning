@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 22% (28/129 lessons) |
+| **Overall Progress** | 22% (29/129 lessons) |
 | **Current Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Current Lesson** | Information Expert |
+| **Current Lesson** | Low Coupling |
 | **Last Update** | 2026-07-08 |
 
 ---
@@ -64,7 +64,7 @@
 - [x] OOA Principles
 - [x] CRC Cards
 - [x] Responsibility-Driven Design
-- [ ] Information Expert
+- [x] Information Expert
 - [ ] Low Coupling
 - [ ] High Cohesion
 - [ ] Creator Pattern
@@ -74,7 +74,7 @@
 - [ ] Indirection
 - [ ] Protected Variations
 
-**Status:** 25% (3/12 lessons)
+**Status:** 33% (4/12 lessons)
 
 ### Module 5 — Discovering Domain Objects
 
@@ -268,21 +268,22 @@
 | 2026-07-07 | Module 4 — Object-Oriented Analysis (OOA) | OOA Principles | ✅ Completed | Lesson snapshot saved with exercise answer and clarification |
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | CRC Cards | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Responsibility-Driven Design | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Information Expert | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 4 — Object-Oriented Analysis (OOA)
-- Lesson: Information Expert
-- Objective: Apply the Information Expert heuristic.
+- Lesson: Low Coupling
+- Objective: Identify and lower coupling in designs.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Lesson** | Information Expert |
+| **Lesson** | Low Coupling |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Responsibility-Driven Design |
+| **Prerequisites** | Information Expert |
 
 ---
 
@@ -301,8 +302,8 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 4 — Information Expert lesson
-2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 9 lessons remaining
+1. **Immediately:** Begin Module 4 — Low Coupling lesson
+2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 8 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Map relationships between core concepts from your glossary
 5. **Milestone:** Module 3 completed — 10/10 lessons ✅

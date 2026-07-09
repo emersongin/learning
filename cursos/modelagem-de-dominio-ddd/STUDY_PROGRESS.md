@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 25% (32/129 lessons) |
+| **Overall Progress** | 26% (33/129 lessons) |
 | **Current Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Current Lesson** | Controller Pattern |
-| **Last Update** | 2026-07-08 |
+| **Current Lesson** | Polymorphism |
+| **Last Update** | 2026-07-09 |
 
 ---
 
@@ -68,13 +68,13 @@
 - [x] Low Coupling
 - [x] High Cohesion
 - [x] Creator Pattern
-- [ ] Controller Pattern
+- [x] Controller Pattern
 - [ ] Polymorphism
 - [ ] Pure Fabrication
 - [ ] Indirection
 - [ ] Protected Variations
 
-**Status:** 58% (7/12 lessons)
+**Status:** 67% (8/12 lessons)
 
 ### Module 5 — Discovering Domain Objects
 
@@ -272,21 +272,22 @@
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Low Coupling | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | High Cohesion | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Creator Pattern | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-09 | Module 4 — Object-Oriented Analysis (OOA) | Controller Pattern | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 4 — Object-Oriented Analysis (OOA)
-- Lesson: Controller Pattern
-- Objective: Model controllers for application workflows.
+- Lesson: Polymorphism
+- Objective: Replace conditionals with polymorphic designs.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Lesson** | Controller Pattern |
+| **Lesson** | Polymorphism |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Creator Pattern |
+| **Prerequisites** | Controller Pattern |
 
 ---
 
@@ -305,8 +306,8 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 4 — Controller Pattern lesson
-2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 5 lessons remaining
+1. **Immediately:** Begin Module 4 — Polymorphism lesson
+2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 4 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Map relationships between core concepts from your glossary
 5. **Milestone:** Module 3 completed — 10/10 lessons ✅

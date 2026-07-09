@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 26% (33/129 lessons) |
+| **Overall Progress** | 26% (34/129 lessons) |
 | **Current Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Current Lesson** | Polymorphism |
+| **Current Lesson** | Pure Fabrication |
 | **Last Update** | 2026-07-09 |
 
 ---
@@ -69,12 +69,12 @@
 - [x] High Cohesion
 - [x] Creator Pattern
 - [x] Controller Pattern
-- [ ] Polymorphism
+- [x] Polymorphism
 - [ ] Pure Fabrication
 - [ ] Indirection
 - [ ] Protected Variations
 
-**Status:** 67% (8/12 lessons)
+**Status:** 75% (9/12 lessons)
 
 ### Module 5 — Discovering Domain Objects
 
@@ -273,21 +273,22 @@
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | High Cohesion | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Creator Pattern | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-09 | Module 4 — Object-Oriented Analysis (OOA) | Controller Pattern | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-09 | Module 4 — Object-Oriented Analysis (OOA) | Polymorphism | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 4 — Object-Oriented Analysis (OOA)
-- Lesson: Polymorphism
-- Objective: Replace conditionals with polymorphic designs.
+- Lesson: Pure Fabrication
+- Objective: Know when to introduce non-domain objects.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Lesson** | Polymorphism |
+| **Lesson** | Pure Fabrication |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Controller Pattern |
+| **Prerequisites** | Polymorphism |
 
 ---
 

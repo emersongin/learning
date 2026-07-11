@@ -12,7 +12,7 @@ metadata:
 
 ## Purpose
 
-Teach exactly one lesson at a time using an approved study plan. This skill reads course documents, identifies the next lesson from progress, and delivers a single structured lesson. It does not create or modify study plans, progress, or course documentation directly; when required, it hands off progress updates and snapshots to the appropriate skills.
+Teach exactly one lesson at a time using an approved study plan. This skill reads course documents, reviews the previous lesson snapshot when starting a new lesson, identifies the next lesson from progress, and delivers a single structured lesson. It does not create or modify study plans, progress, or course documentation directly; when required, it hands off progress updates and snapshots to the appropriate skills.
 
 ## Communication and language
 
@@ -46,6 +46,40 @@ Read both `study_plan.md` and `study_progress.md`. Use `study_progress.md` as th
 - lesson objective
 
 Never choose lessons yourself, skip lessons, or change lesson order. Always follow the approved curriculum and the progress document.
+
+## Previous lesson review (required first step)
+
+When starting a **new lesson delivery**, complete this step **before** writing the Introduction. Do not skip it when teaching the next lesson in the curriculum.
+
+This step does **not** apply when the interaction is only answering a question, showing an exercise answer, updating progress, creating a snapshot, or handling follow-up options for a lesson already presented in the conversation.
+
+### 1. Identify the previous lesson
+
+Using `study_plan.md`, locate the next lesson already determined from progress. The immediately previous lesson is the one that comes directly before it in the approved curriculum order (within the same module, or the last lesson of the previous module when crossing module boundaries).
+
+If the next lesson is the first lesson in the course, there is no previous lesson. Skip the remaining steps in this section and proceed to Teaching structure.
+
+### 2. Read the previous lesson snapshot
+
+Look for the snapshot in the course `lessons/` directory using the `{module}-{lesson}-*.md` naming pattern from the `lesson-snapshot` skill (for example, `cursos/[course_name]/lessons/2-7-Refining_Concepts.md`).
+
+If multiple files match the module-lesson prefix, read the one that corresponds to the previous lesson title from the study plan.
+
+If no snapshot exists, proceed without it. Do not block the lesson. Rely on `study_plan.md` and `study_progress.md` for continuity.
+
+### 3. Apply continuity from the snapshot
+
+When a snapshot is available, use it to keep teaching consistent across sessions:
+
+- terminology and vocabulary already introduced
+- tone, depth, and explanation style
+- examples, analogies, or scenarios already used
+- concepts the student has already seen
+- natural bridges from the previous lesson into the current one
+
+Reference prior material only when it helps the current lesson. Do not repeat the full previous lesson.
+
+In the Introduction, include a brief, natural connection to what was covered in the previous lesson when a snapshot exists or when progress shows the previous lesson as completed.
 
 ## Teaching structure
 
@@ -205,6 +239,7 @@ This skill may:
 
 - read study plans
 - read progress
+- read previous lesson snapshots for continuity
 - teach lessons
 - answer questions about the current lesson
 - propose exercises
@@ -226,7 +261,7 @@ This skill must never:
 ## Teaching principles
 
 - adapt explanations to the student’s recorded level
-- maintain consistency with the approved curriculum
+- maintain consistency with the approved curriculum and with the previous lesson snapshot when available (see Previous lesson review)
 - prefer clarity over completeness
 - teach one concept at a time
 - assume only knowledge already covered by previous lessons

@@ -10,10 +10,10 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 8% (6/71 lições) |
+| **Progresso Geral** | 10% (7/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
 | **Tópico Atual** | Tópico 1: Fundamentos de C# |
-| **Lição Atual** | 1.7 — Tratamento de exceções |
+| **Lição Atual** | 1.8 — Async/Await em C# |
 | **Última Atualização** | 2026-07-15 |
 
 ---
@@ -27,10 +27,10 @@
 - [x] Lição 1.4 — OOP: Classes e herança
 - [x] Lição 1.5 — Interfaces e polimorfismo
 - [x] Lição 1.6 — Collections
-- [ ] Lição 1.7 — Tratamento de exceções
+- [x] Lição 1.7 — Tratamento de exceções
 - [ ] Lição 1.8 — Async/Await em C#
 
-**Status:** 75% (6/8 lições)
+**Status:** 88% (7/8 lições)
 
 ### Tópico 2: Introdução à Engine Unity
 - [ ] Lição 2.1 — Interface e navegação
@@ -144,6 +144,7 @@
 | 2026-07-06 | Tópico 1: Fundamentos de C# | 1.4 — OOP: Classes e herança | ✅ Completed | Lesson snapshot saved |
 | 2026-07-06 | Tópico 1: Fundamentos de C# | 1.5 — Interfaces e polimorfismo | ✅ Completed | Lesson snapshot saved |
 | 2026-07-15 | Tópico 1: Fundamentos de C# | 1.6 — Collections | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-15 | Tópico 1: Fundamentos de C# | 1.7 — Tratamento de exceções | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
@@ -152,10 +153,10 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | 1: Fundamentos de C# |
-| **Lição** | 1.7 — Tratamento de exceções |
+| **Lição** | 1.8 — Async/Await em C# |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Lição 1.6 — Collections |
-| **Objetivo** | Capturar e lidar com erros |
+| **Pré-requisitos** | Lição 1.7 — Tratamento de exceções |
+| **Objetivo** | Trabalhar com operações assíncronas para WebSocket |
 
 ---
 
@@ -168,10 +169,12 @@
 - Lição 1.4 concluída — classes, herança, virtual/override e encapsulamento
 - Lição 1.5 concluída — interfaces, polimorfismo, múltiplas interfaces e casting seguro
 - Lição 1.6 concluída — Arrays, List, Dictionary e iteração segura
+- Lição 1.7 concluída — try/catch/finally, throw e validação vs exceção
 
 ### Experiência Prática
 - Exercício de modelagem Card/CreatureCard/SpellCard/Player (pendente de envio pelo estudante)
 - Exercício DeckManager (List + Dictionary) — resposta incluída no snapshot
+- Exercício DeckManager com exceções — resposta incluída no snapshot
 
 ### Dúvidas e Dificuldades
 - (Nenhuma registrada)
@@ -180,7 +183,7 @@
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 1.7 (Tratamento de exceções)
+1. **Imediatamente:** Começar Lição 1.8 (Async/Await em C#)
 2. **Configuração:** Instalar Unity Editor e Visual Studio Code (se ainda não feito)
 3. **Repositório:** Criar projeto Git para versionamento
 4. **Comunicação:** Conectar com time de backend para alinhamento

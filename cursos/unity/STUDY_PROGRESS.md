@@ -10,11 +10,11 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 7% (5/71 lições) |
+| **Progresso Geral** | 8% (6/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
 | **Tópico Atual** | Tópico 1: Fundamentos de C# |
-| **Lição Atual** | 1.6 — Collections |
-| **Última Atualização** | 2026-07-06 |
+| **Lição Atual** | 1.7 — Tratamento de exceções |
+| **Última Atualização** | 2026-07-15 |
 
 ---
 
@@ -26,11 +26,11 @@
 - [x] Lição 1.3 — Funções e métodos
 - [x] Lição 1.4 — OOP: Classes e herança
 - [x] Lição 1.5 — Interfaces e polimorfismo
-- [ ] Lição 1.6 — Collections
+- [x] Lição 1.6 — Collections
 - [ ] Lição 1.7 — Tratamento de exceções
 - [ ] Lição 1.8 — Async/Await em C#
 
-**Status:** 63% (5/8 lições)
+**Status:** 75% (6/8 lições)
 
 ### Tópico 2: Introdução à Engine Unity
 - [ ] Lição 2.1 — Interface e navegação
@@ -106,7 +106,7 @@
 ### Tópico 8: Assets e Importação
 - [ ] Lição 8.1 — Importação de modelos 3D
 - [ ] Lição 8.2 — Texturas e materiais
-- [ ] Lição 8.3 — Organizção de Assets
+- [ ] Lição 8.3 — Organização de Assets
 - [ ] Lição 8.4 — Otimização de modelos
 - [ ] Lição 8.5 — Animações e rigs
 - [ ] Lição 8.6 — Asset Store
@@ -143,6 +143,7 @@
 | 2026-07-06 | Tópico 1: Fundamentos de C# | 1.3 — Funções e métodos | ✅ Completed | Lesson snapshot saved with ref/out supplement |
 | 2026-07-06 | Tópico 1: Fundamentos de C# | 1.4 — OOP: Classes e herança | ✅ Completed | Lesson snapshot saved |
 | 2026-07-06 | Tópico 1: Fundamentos de C# | 1.5 — Interfaces e polimorfismo | ✅ Completed | Lesson snapshot saved |
+| 2026-07-15 | Tópico 1: Fundamentos de C# | 1.6 — Collections | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
@@ -151,10 +152,10 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | 1: Fundamentos de C# |
-| **Lição** | 1.6 — Collections |
+| **Lição** | 1.7 — Tratamento de exceções |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Lição 1.5 — Interfaces e polimorfismo |
-| **Objetivo** | Gerenciar dados (crucial para deck) |
+| **Pré-requisitos** | Lição 1.6 — Collections |
+| **Objetivo** | Capturar e lidar com erros |
 
 ---
 
@@ -166,9 +167,11 @@
 - Lição 1.3 concluída — métodos, escopo, ref/out e overloading
 - Lição 1.4 concluída — classes, herança, virtual/override e encapsulamento
 - Lição 1.5 concluída — interfaces, polimorfismo, múltiplas interfaces e casting seguro
+- Lição 1.6 concluída — Arrays, List, Dictionary e iteração segura
 
 ### Experiência Prática
 - Exercício de modelagem Card/CreatureCard/SpellCard/Player (pendente de envio pelo estudante)
+- Exercício DeckManager (List + Dictionary) — resposta incluída no snapshot
 
 ### Dúvidas e Dificuldades
 - (Nenhuma registrada)
@@ -177,7 +180,7 @@
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 1.6 (Collections)
+1. **Imediatamente:** Começar Lição 1.7 (Tratamento de exceções)
 2. **Configuração:** Instalar Unity Editor e Visual Studio Code (se ainda não feito)
 3. **Repositório:** Criar projeto Git para versionamento
 4. **Comunicação:** Conectar com time de backend para alinhamento
@@ -209,4 +212,4 @@ Após completar este plano, explorar:
 
 ---
 
-**Última atualização:** 2026-07-06
+**Última atualização:** 2026-07-15

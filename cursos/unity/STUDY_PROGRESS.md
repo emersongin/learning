@@ -10,11 +10,11 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 25% (18/71 lições) |
+| **Progresso Geral** | 27% (19/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
 | **Tópico Atual** | Tópico 3: Networking e WebSocket |
-| **Lição Atual** | 3.3 — Conexão e autenticação |
-| **Última Atualização** | 2026-07-23 |
+| **Lição Atual** | 3.4 — Envio e recebimento de mensagens |
+| **Última Atualização** | 2026-07-24 |
 
 ---
 
@@ -47,14 +47,14 @@
 ### Tópico 3: Networking e WebSocket
 - [x] Lição 3.1 — Conceitos de networking e WebSocket
 - [x] Lição 3.2 — Biblioteca WebSocket em C#
-- [ ] Lição 3.3 — Conexão e autenticação
+- [x] Lição 3.3 — Conexão e autenticação
 - [ ] Lição 3.4 — Envio e recebimento de mensagens
 - [ ] Lição 3.5 — Tratamento de eventos de conexão
 - [ ] Lição 3.6 — Sincronização de estado
 - [ ] Lição 3.7 — Resiliência e reconexão
 - [ ] Lição 3.8 — Debugging de comunicação
 
-**Status:** 25% (2/8 lições)
+**Status:** 38% (3/8 lições)
 
 ### Tópico 4: Renderização 3D e Estilo PSX
 - [ ] Lição 4.1 — Câmeras 3D
@@ -156,6 +156,7 @@
 | 2026-07-22 | Tópico 2: Introdução à Engine Unity | 2.8 — Tags, Layers, Find/GetComponent | ✅ Completed | Lesson snapshot saved with exercise answer and Q&A extra |
 | 2026-07-23 | Tópico 3: Networking e WebSocket | 3.1 — Conceitos de networking e WebSocket | ✅ Completed | Lesson snapshot saved with exercise answer and Q&A (double-click) |
 | 2026-07-23 | Tópico 3: Networking e WebSocket | 3.2 — Biblioteca WebSocket em C# | ✅ Completed | Lesson snapshot saved with exercise answer and Q&A (Hierarchy/WebGL) |
+| 2026-07-24 | Tópico 3: Networking e WebSocket | 3.3 — Conexão e autenticação com API | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
@@ -164,10 +165,10 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | 3: Networking e WebSocket |
-| **Lição** | 3.3 — Conexão e autenticação com API |
+| **Lição** | 3.4 — Envio e recebimento de mensagens |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Lição 3.2 — Biblioteca WebSocket em C# |
-| **Objetivo** | Estabelecer conexão com backend |
+| **Pré-requisitos** | Lição 3.3 — Conexão e autenticação com API |
+| **Objetivo** | Serializar/desserializar JSON |
 
 ---
 
@@ -192,6 +193,7 @@
 - Lição 2.8 concluída — Tags vs Layers, Find/FindWithTag/GetComponent, SceneBinder; Q&A (Proxy, IDs, analogias web)
 - Lição 3.1 concluída — cliente vs servidor, HTTP vs WebSocket, mensagens tipadas, intenção vs estado confirmado; Q&A (clique duplo / trava em voo)
 - Lição 3.2 concluída — ClientWebSocket, wrapper/IGameSocket, loop de receive assíncrono, WebGL vs nativo; Q&A (Hierarchy Systems/Network)
+- Lição 3.3 concluída — login HTTP → token → WebSocket; padrões A/B/C; IsConnected vs IsAuthenticated; cuidados WebGL/logs
 
 ### Experiência Prática
 - Exercício de modelagem Card/CreatureCard/SpellCard/Player (pendente de envio pelo estudante)
@@ -208,6 +210,7 @@
 - Exercício SceneBinder (FindWithTag HandAnchor + FindGameObjectsWithTag Card + GetComponent) — resposta incluída no snapshot
 - Exercício contrato de mensagens WebSocket (6 types + por que clique ≠ apagar carta) — resposta incluída no snapshot
 - Exercício IGameSocket / wrapper vs CardProxy / WebGL — resposta incluída no snapshot
+- Exercício conexão/auth (fluxo, padrão A/B/C, IsConnected vs IsAuthenticated, WebGL) — resposta incluída no snapshot
 
 ### Dúvidas e Dificuldades
 - (Nenhuma registrada)
@@ -216,7 +219,7 @@
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 3.3 (Conexão e autenticação com API)
+1. **Imediatamente:** Começar Lição 3.4 (Envio e recebimento de mensagens)
 2. **Configuração:** Manter Unity Editor e editor de código instalados
 3. **Repositório:** Versionar o projeto Unity com Git quando começar a montar cenas
 4. **Comunicação:** Conectar com time de backend para alinhamento do contrato de eventos
@@ -248,4 +251,4 @@ Após completar este plano, explorar:
 
 ---
 
-**Última atualização:** 2026-07-23
+**Última atualização:** 2026-07-24

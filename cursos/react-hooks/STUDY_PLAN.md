@@ -37,7 +37,7 @@ Evidence is the student's evolving task manager, a working asynchronous fake API
 **Description:** Follow a step-by-step setup from an empty directory: verify or install Node.js LTS and npm, create a React application with Vite, open it in the editor, run it, and inspect the browser and terminal.  
 **Learning objective:** Run the study application independently and identify its initial files.
 
-**Required delivery:** In the first lesson message, give the full Windows setup sequence: verify or install Node.js and npm, create the React project with Vite, install its dependencies, open the project in the editor, start the development server, and open the address shown in the terminal. Explain the purpose of the initial files and how to stop and restart the server. Verify that the student can run the application and identify its initial files before offering to mark Lesson 0 complete.
+**Required delivery:** In the first lesson message, give the full Windows setup sequence: verify or install Node.js and npm, create the React project with Vite, install its dependencies, open the project in the editor, start the development server, and open the address shown in the terminal. Explain the purpose of the initial files and how to stop and restart the server. Include the completion option in the end-of-lesson menu.
 
 ### Topic 1: State and Rendering
 
@@ -153,7 +153,7 @@ Follow global lesson numbers. Allow additional practice time without expanding t
 - Teach in Brazilian Portuguese; keep repository planning artifacts in English.
 - Use Windows-compatible instructions and fenced code blocks for every command or code example.
 - Present all planned instructional content for each lesson in the first lesson message, including the full guided walkthrough, commands or examples where applicable, expected results, and a summary. Put the follow-up menu after the complete lesson, without pausing for confirmation between sections or walkthrough steps.
-- Give feedback and troubleshoot one step at a time during follow-up practice. Offer to mark the lesson complete only after the student confirms or demonstrates its expected outcome and any required practice has been checked.
+- Give feedback and troubleshoot one step at a time during follow-up practice. Include the option to mark an incomplete lesson as done in the first lesson message. Selecting it or explicitly asking to mark the lesson as done confirms completion.
 - Begin each lesson from the previous lesson's working result.
 - Explain the need before introducing its Hook; reuse earlier Hooks naturally.
 - Include a short conceptual explanation, guided construction, an independently attempted exercise, observable behavior, and a comparison of alternatives.

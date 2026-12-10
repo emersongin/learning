@@ -8,18 +8,18 @@
 
 | Metric | Value |
 |--------|-------|
-| Overall Progress | 0% (0/13 lessons) |
-| Current Topic | Environment Preparation |
-| Current Lesson | 0 — Preparing the Windows Environment |
+| Overall Progress | 8% (1/13 lessons) |
+| Current Topic | State and Rendering |
+| Current Lesson | 1 — From Interaction to Rendering |
 | Last Update | 2026-12-10 |
 
 ## Progress by Topic
 
 ### Preparation: Environment Preparation
 
-- [ ] Lesson 0 — Preparing the Windows Environment
+- [x] Lesson 0 — Preparing the Windows Environment
 
-**Status:** 0% (0/1 lessons)
+**Status:** 100% (1/1 lessons)
 
 ### Topic 1: State and Rendering
 
@@ -60,16 +60,17 @@
 | 2026-11-21 | All | 0–12 | Plan approved | Core course approved with Windows preparation, one evolving task manager, and a gradual fake API in a separate module within the same repository. No lessons completed. |
 | 2026-12-10 | Environment Preparation | 0 | Completed | Marked complete at the student's request. Node.js and npm were verified in the workspace; running the React project was not confirmed. |
 | 2026-12-10 | Environment Preparation | 0 | Reopened | Completion was removed at the student's request. The full React project setup and verification are pending. |
+| 2026-12-10 | Environment Preparation | 0 | Completed | The student explicitly confirmed completion. The Vite React project and its initial files are present. |
 
 ## Next Lesson
 
 | Property | Value |
 |----------|-------|
-| Topic | Environment Preparation |
-| Lesson | 0 — Preparing the Windows Environment |
-| Estimated Duration | 30–60 minutes |
-| Prerequisites | Windows computer, browser, and permission to install development tools if needed |
-| Expected Evidence | React application runs locally; student can identify its initial files and restart it |
+| Topic | State and Rendering |
+| Lesson | 1 — From Interaction to Rendering |
+| Estimated Duration | About 30–60 minutes |
+| Prerequisites | React practice project from Lesson 0 |
+| Expected Evidence | The student can add a task and explain how an event and a state update produce a new render. |
 
 ## Student Notes
 
@@ -88,14 +89,12 @@
 
 ### Blockers and Open Questions
 
-- Node.js and npm were verified in the workspace. The React project still needs to be verified for hands-on practice.
 - Record exercise difficulties and the student's explanations during teaching.
 
 ## Recommended Next Steps
 
-1. Present the full Lesson 0 walkthrough in one message.
-2. Create the React project, run it locally, and verify that the student can identify its initial files and restart the server.
-3. Record completion after verification, then proceed to Lesson 1 at the student's request.
+1. Start the Vite development server for the existing React project.
+2. Use Lesson 1 to add the first task interaction with `useState`.
 
 ## Future Enhancements
 

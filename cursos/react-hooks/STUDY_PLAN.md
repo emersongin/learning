@@ -37,6 +37,8 @@ Evidence is the student's evolving task manager, a working asynchronous fake API
 **Description:** Follow a step-by-step setup from an empty directory: verify or install Node.js LTS and npm, create a React application with Vite, open it in the editor, run it, and inspect the browser and terminal.  
 **Learning objective:** Run the study application independently and identify its initial files.
 
+**Required delivery:** In the first lesson message, give the full Windows setup sequence: verify or install Node.js and npm, create the React project with Vite, install its dependencies, open the project in the editor, start the development server, and open the address shown in the terminal. Explain the purpose of the initial files and how to stop and restart the server. Verify that the student can run the application and identify its initial files before offering to mark Lesson 0 complete.
+
 ### Topic 1: State and Rendering
 
 **Explanation:** Builds the React mental model through interactions, collections, and a modal form. Each lesson extends the same task manager before asynchronous integration is introduced.
@@ -150,7 +152,8 @@ Follow global lesson numbers. Allow additional practice time without expanding t
 
 - Teach in Brazilian Portuguese; keep repository planning artifacts in English.
 - Use Windows-compatible instructions and fenced code blocks for every command or code example.
-- Present one activity or decision at a time and wait for the student's work before advancing.
+- Present all planned instructional content for each lesson in the first lesson message, including the full guided walkthrough, commands or examples where applicable, expected results, and a summary. Put the follow-up menu after the complete lesson, without pausing for confirmation between sections or walkthrough steps.
+- Give feedback and troubleshoot one step at a time during follow-up practice. Offer to mark the lesson complete only after the student confirms or demonstrates its expected outcome and any required practice has been checked.
 - Begin each lesson from the previous lesson's working result.
 - Explain the need before introducing its Hook; reuse earlier Hooks naturally.
 - Include a short conceptual explanation, guided construction, an independently attempted exercise, observable behavior, and a comparison of alternatives.
@@ -183,4 +186,4 @@ Follow global lesson numbers. Allow additional practice time without expanding t
 - Exclude backend implementation, routing, authentication, external form/state libraries, exhaustive React internals, and advanced performance engineering.
 - Additional Hooks and custom Hooks are a future continuation, not required lessons or exercises in this course.
 - Preserve existing courses and their progress, including react-web and full-stack-symfony-react.
-- STUDY_PLAN.md is the immutable approved curriculum; teaching progress belongs in STUDY_PROGRESS.md.
+- STUDY_PLAN.md is the approved curriculum and changes only at the student's request. Teaching progress belongs in STUDY_PROGRESS.md.

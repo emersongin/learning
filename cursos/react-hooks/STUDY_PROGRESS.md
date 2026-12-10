@@ -2,7 +2,7 @@
 
 **Plan Created:** 2026-11-21  
 **Student:** Andrey  
-**Started:** Not started
+**Started:** 2026-12-10
 
 ## Current Status
 
@@ -11,7 +11,7 @@
 | Overall Progress | 0% (0/13 lessons) |
 | Current Topic | Environment Preparation |
 | Current Lesson | 0 — Preparing the Windows Environment |
-| Last Update | 2026-11-21 |
+| Last Update | 2026-12-10 |
 
 ## Progress by Topic
 
@@ -58,6 +58,8 @@
 | Date | Topic | Lesson | Status | Notes |
 |------|-------|--------|--------|-------|
 | 2026-11-21 | All | 0–12 | Plan approved | Core course approved with Windows preparation, one evolving task manager, and a gradual fake API in a separate module within the same repository. No lessons completed. |
+| 2026-12-10 | Environment Preparation | 0 | Completed | Marked complete at the student's request. Node.js and npm were verified in the workspace; running the React project was not confirmed. |
+| 2026-12-10 | Environment Preparation | 0 | Reopened | Completion was removed at the student's request. The full React project setup and verification are pending. |
 
 ## Next Lesson
 
@@ -67,7 +69,7 @@
 | Lesson | 0 — Preparing the Windows Environment |
 | Estimated Duration | 30–60 minutes |
 | Prerequisites | Windows computer, browser, and permission to install development tools if needed |
-| Expected Evidence | React application runs locally; student can identify its files and restart it |
+| Expected Evidence | React application runs locally; student can identify its initial files and restart it |
 
 ## Student Notes
 
@@ -86,15 +88,14 @@
 
 ### Blockers and Open Questions
 
-- Windows tool versions and project environment will be verified during Lesson 0.
+- Node.js and npm were verified in the workspace. The React project still needs to be verified for hands-on practice.
 - Record exercise difficulties and the student's explanations during teaching.
 
 ## Recommended Next Steps
 
-1. Begin Lesson 0 with a Windows environment check and step-by-step setup.
-2. Prepare the minimal React project in this repository without implementing the fake API in advance.
-3. Proceed to Lesson 1 only after the student can run the application.
-4. Mark a lesson complete only after its practice and explanation have been checked.
+1. Present the full Lesson 0 walkthrough in one message.
+2. Create the React project, run it locally, and verify that the student can identify its initial files and restart the server.
+3. Record completion after verification, then proceed to Lesson 1 at the student's request.
 
 ## Future Enhancements
 

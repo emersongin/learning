@@ -1,0 +1,204 @@
+---
+module_number: 2
+lesson_in_module: 1
+lesson_number: 2-1
+lesson_name: Mantendo referências entre renderizações
+captured_date: 2026-12-11
+course: react-hooks
+---
+
+# Aula 4 — Mantendo referências entre renderizações
+
+Agora entramos no tópico de referências e sincronização. Primeiro veremos `useRef`; nas próximas aulas, carregamento de dados e efeitos.
+
+Na aula anterior, o editor guardava o texto em estado. Imagine acrescentar um botão **“Voltar ao campo”**, que coloca o cursor no título sem alterar o conteúdo.
+
+Precisamos acessar o elemento do navegador para executar uma ação sobre ele. Guardar esse elemento em estado não traz benefício: não queremos renderizar novamente apenas porque temos acesso ao campo.
+
+É uma situação adequada para `useRef`.
+
+## Teoria — uma informação que permanece guardada
+
+Assim como o estado, uma ref permanece entre renderizações da mesma instância do componente.
+
+A diferença principal é: **alterar uma ref não solicita uma renderização**.
+
+```jsx
+const inputRef = useRef(null);
+```
+
+O Hook retorna um objeto com a propriedade `current`:
+
+```jsx
+inputRef.current
+```
+
+Inicialmente, ela contém o valor passado ao Hook — neste caso, `null`.
+
+Você pode usar uma ref para guardar um elemento do navegador ou um valor auxiliar que não precisa aparecer na interface.
+
+## Teoria — acessando o campo do editor
+
+No arquivo do editor, inclua o Hook na importação:
+
+```jsx
+import { useRef, useState } from 'react';
+```
+
+Dentro do componente, crie a ref junto ao estado:
+
+```jsx
+const [draftTitle, setDraftTitle] = useState(task.title);
+const titleInputRef = useRef(null);
+```
+
+Conecte a ref ao campo existente:
+
+```jsx
+<input
+  ref={titleInputRef}
+  id="edit-title"
+  value={draftTitle}
+  onChange={(event) => setDraftTitle(event.target.value)}
+/>
+```
+
+Depois que o React coloca esse campo no DOM, ele atribui o elemento à propriedade `current`.
+
+Agora adicione um handler:
+
+```jsx
+function handleFocusTitle() {
+  titleInputRef.current?.focus();
+}
+```
+
+E um botão dentro do formulário:
+
+```jsx
+<button type="button" onClick={handleFocusTitle}>
+  Voltar ao campo
+</button>
+```
+
+Ao clicar, o cursor retorna ao campo. O texto continua sendo controlado pelo estado.
+
+O operador `?.` chama o método somente se existir um elemento naquele momento.
+
+**Estado e ref trabalham juntos:** o estado controla o texto; a ref permite agir sobre o elemento.
+
+## Teoria — guardando um valor auxiliar
+
+Refs também podem guardar números e outros valores. Para observar isso, acrescente ao editor:
+
+```jsx
+const focusRequestsRef = useRef(0);
+
+function handleFocusTitle() {
+  focusRequestsRef.current += 1;
+
+  console.log(
+    'Pedidos de foco:',
+    focusRequestsRef.current
+  );
+
+  titleInputRef.current?.focus();
+}
+```
+
+Cada clique incrementa o número, e o console mostra o total. O valor permanece guardado mesmo que você digite e provoque novas renderizações.
+
+Uma variável local comum seria recriada a cada execução do componente. A ref mantém o mesmo objeto entre essas execuções.
+
+Mas existe uma diferença essencial: esse incremento **não atualiza a tela**. Se o objetivo fosse apresentar um contador de cliques na interface, usaríamos estado.
+
+## Um passo além — por que não colocar tudo em refs?
+
+Voltando à sua dúvida sobre campos de digitação: uma ref pode acessar o texto de um campo não controlado no momento do envio.
+
+Este é um exemplo isolado dessa alternativa:
+
+```jsx
+function QuickTaskForm({ onAdd }) {
+  const inputRef = useRef(null);
+
+  function handleSubmit(event) {
+    event.preventDefault();
+
+    const input = inputRef.current;
+
+    if (!input) return;
+
+    const title = input.value.trim();
+
+    if (!title) return;
+
+    onAdd(title);
+    input.value = '';
+  }
+
+  return (
+    <form onSubmit={handleSubmit}>
+      <label htmlFor="quick-title">Nova tarefa</label>
+
+      <input id="quick-title" ref={inputRef} />
+
+      <button type="submit">Adicionar</button>
+    </form>
+  );
+}
+```
+
+Aqui, o navegador mantém o texto. Digitar não solicita uma renderização React por meio desse campo, porque não há setter sendo chamado.
+
+Isso pode atender bem a um formulário que só precisa do valor no envio. Porém, se quisermos mostrar uma prévia ou habilitar o botão conforme o texto digitado, o estado oferece a atualização da interface.
+
+**Ponto mais difícil:** persistir um valor e atualizar a tela são necessidades diferentes. A ref é como uma anotação no seu bolso: ela continua lá, mas ninguém fica sabendo automaticamente quando você a altera.
+
+## Casos especiais
+
+Uma ref de elemento pode conter `null` antes da montagem e depois que o elemento é removido. Por isso, acesse o elemento em um momento apropriado, como o handler de um botão já visível.
+
+Além disso, a ref pertence à instância do componente. Se o editor for desmontado ou recriado com outra chave, sua ref também começa novamente — assim como o estado da aula anterior.
+
+## Erros comuns
+
+Não use uma ref como fonte de informação que precisa atualizar a interface. Alterá-la não avisa ao React que deve renderizar novamente.
+
+Evite ler ou escrever refs durante a renderização; faça esse trabalho nos handlers quando estiver respondendo a uma interação.
+
+E não altere diretamente pela ref o valor de um campo que já é controlado pelo estado: o estado deve continuar sendo sua fonte de verdade.
+
+## Boas práticas
+
+Use refs para acessar elementos específicos e guardar informações auxiliares que não participam da apresentação.
+
+Para focar um campo já montado após um clique, o handler é suficiente. Se o campo ainda será criado por uma atualização de estado, tentar focá-lo imediatamente pode ser cedo demais.
+
+Uma ref **guarda o acesso ou o valor**; ela não executa ações automaticamente após renderizações. Essa responsabilidade será discutida quando chegarmos aos efeitos.
+
+## Resumo e termos-chave
+
+| Recurso | Preserva entre renderizações? | Alterá-lo solicita renderização? | Uso nesta aula |
+|---|---|---|---|
+| Variável local | Não | Não | Valor temporário de uma operação. |
+| Estado | Sim | Sim, sujeito às regras do React | Texto exibido pelo campo controlado. |
+| Ref | Sim | Não | Elemento do campo e contador auxiliar. |
+
+**Termos-chave**
+
+- **Ref:** objeto persistente retornado por `useRef`. Usamos para guardar acesso ao campo.
+- **`current`:** propriedade que contém o valor guardado. Usamos para acessar o elemento ou atualizar um valor auxiliar.
+- **DOM:** representação da página no navegador. A ref permite acessar um elemento dessa representação.
+- **Campo não controlado:** campo cujo valor é mantido pelo navegador. Podemos ler seu conteúdo no envio.
+
+## Esclarecimento posterior — comparação com getElementById
+
+**Sim, quando usado em um elemento, o `useRef` tem uma finalidade parecida com `document.getElementById`: permitir acessar esse elemento.** A diferença está em como você obtém o acesso:
+
+- **`document.getElementById`:** procura um elemento na página pelo ID.
+- **`useRef` conectado ao JSX:** o próprio React coloca o elemento em `current`, sem precisar procurá-lo pelo ID.
+
+Com esse acesso, você pode focar o campo, selecionar o texto ou ler seu valor.
+
+**E sim, também pode guardar valores comuns**, como números, objetos e identificadores de temporizadores. Esses valores permanecem entre renderizações, mas alterá-los não solicita uma nova renderização.

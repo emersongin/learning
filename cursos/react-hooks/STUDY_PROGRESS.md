@@ -8,10 +8,10 @@
 
 | Metric | Value |
 |--------|-------|
-| Overall Progress | 31% (4/13 lessons) |
+| Overall Progress | 38% (5/13 lessons) |
 | Current Topic | References and Synchronization |
-| Current Lesson | 4 — Keeping References Between Renders |
-| Last Update | 2026-12-10 |
+| Current Lesson | 5 — Loading Tasks from the Fake API |
+| Last Update | 2026-12-11 |
 
 ## Progress by Topic
 
@@ -31,11 +31,11 @@
 
 ### Topic 2: References and Synchronization
 
-- [ ] Lesson 4 — Keeping References Between Renders
+- [x] Lesson 4 — Keeping References Between Renders
 - [ ] Lesson 5 — Loading Tasks from the Fake API
 - [ ] Lesson 6 — Dependencies, Cleanup, and Late Responses
 
-**Status:** 0% (0/3 lessons)
+**Status:** 33% (1/3 lessons)
 
 ### Topic 3: Memoization and Function References
 
@@ -64,16 +64,17 @@
 | 2026-12-10 | State and Rendering | 1 | Completed | Explicitly completed at the student's request. Lesson and follow-up explanations saved; independent exercise execution was not verified. |
 | 2026-12-10 | State and Rendering | 2 | Completed | Explicitly completed at the student's request; lesson snapshot saved. Independent exercise execution was not verified. |
 | 2026-12-10 | State and Rendering | 3 | Completed | Explicitly completed at the student's request; lesson snapshot saved. Independent exercise execution was not verified. |
+| 2026-12-11 | References and Synchronization | 4 | Completed | Explicitly completed at the student's request. Lesson and getElementById comparison saved; independent exercise execution was not verified. |
 
 ## Next Lesson
 
 | Property | Value |
 |----------|-------|
 | Topic | References and Synchronization |
-| Lesson | 4 — Keeping References Between Renders |
+| Lesson | 5 — Loading Tasks from the Fake API |
 | Estimated Duration | About 30–60 minutes |
-| Prerequisites | Controlled forms and component identity from Lesson 3 |
-| Expected Evidence | The student can focus a field from an interaction and distinguish state, refs, and synchronization. |
+| Prerequisites | State, refs, and user event handlers from Lessons 1–4 |
+| Expected Evidence | The student can load tasks from a separate fake API module, show loading/errors, and distinguish effects from explicit user actions. |
 
 ## Student Notes
 
@@ -99,7 +100,7 @@
 ## Recommended Next Steps
 
 1. Start the Vite development server for the existing React project.
-2. Continue with Lesson 4: persistent references and focusing fields from user interactions.
+2. Continue with Lesson 5: loading tasks from the fake API and distinguishing synchronization from event handlers.
 
 ## Future Enhancements
 

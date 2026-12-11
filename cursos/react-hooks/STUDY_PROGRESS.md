@@ -8,9 +8,9 @@
 
 | Metric | Value |
 |--------|-------|
-| Overall Progress | 8% (1/13 lessons) |
+| Overall Progress | 15% (2/13 lessons) |
 | Current Topic | State and Rendering |
-| Current Lesson | 1 — From Interaction to Rendering |
+| Current Lesson | 2 — Updating Lists and Calculating Values |
 | Last Update | 2026-12-10 |
 
 ## Progress by Topic
@@ -23,11 +23,11 @@
 
 ### Topic 1: State and Rendering
 
-- [ ] Lesson 1 — From Interaction to Rendering
+- [x] Lesson 1 — From Interaction to Rendering
 - [ ] Lesson 2 — Updating Lists and Calculating Values
 - [ ] Lesson 3 — Editing Tasks in a Modal
 
-**Status:** 0% (0/3 lessons)
+**Status:** 33% (1/3 lessons)
 
 ### Topic 2: References and Synchronization
 
@@ -62,15 +62,17 @@
 | 2026-12-10 | Environment Preparation | 0 | Reopened | Completion was removed at the student's request. The full React project setup and verification are pending. |
 | 2026-12-10 | Environment Preparation | 0 | Completed | The student explicitly confirmed completion. The Vite React project and its initial files are present. |
 
+| 2026-12-10 | State and Rendering | 1 | Completed | Explicitly completed at the student's request. Lesson and follow-up explanations saved; independent exercise execution was not verified. |
+
 ## Next Lesson
 
 | Property | Value |
 |----------|-------|
 | Topic | State and Rendering |
-| Lesson | 1 — From Interaction to Rendering |
+| Lesson | 2 — Updating Lists and Calculating Values |
 | Estimated Duration | About 30–60 minutes |
-| Prerequisites | React practice project from Lesson 0 |
-| Expected Evidence | The student can add a task and explain how an event and a state update produce a new render. |
+| Prerequisites | Task addition and state/rendering concepts from Lesson 1 |
+| Expected Evidence | The student can complete, remove, and filter tasks without mutation and distinguish stored state from derived values. |
 
 ## Student Notes
 
@@ -80,6 +82,8 @@
 - Wants to distinguish asynchronous actions from synchronization effects and understand when state is sufficient.
 - Wants clarity about useRef versus effects and memoized calculations versus JSX and components.
 - Needs to understand render behavior, form state preservation, dependencies, and closures through practice.
+
+- Discussed why controlled inputs do not loop and when uncontrolled fields with refs or local form state are appropriate.
 
 ### Practical Experience
 
@@ -94,7 +98,7 @@
 ## Recommended Next Steps
 
 1. Start the Vite development server for the existing React project.
-2. Use Lesson 1 to add the first task interaction with `useState`.
+2. Continue with Lesson 2: immutable list updates, functional setters, and derived values.
 
 ## Future Enhancements
 

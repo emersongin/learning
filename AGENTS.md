@@ -1,5 +1,9 @@
 # Agents
 
+## Recording a lesson
+
+When Andrey asks to record a lesson ("registre a aula"), treat this as authorization to create a new branch from updated `main`, save the delivered lesson through `lesson-snapshot`, mark that lesson complete through `progress-tracker`, commit and push the relevant changes, and merge the branch into `main`. Inspect repository state first, preserve unrelated changes, and verify the remote merge. Do not request the same authorization again. Continue to the next lesson when explicitly requested.
+
 ## Source of truth
 
 `.agents/` is the **only** source of rules, skills, and workflows for agents in this repository.

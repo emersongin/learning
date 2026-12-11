@@ -8,9 +8,9 @@
 
 | Metric | Value |
 |--------|-------|
-| Overall Progress | 15% (2/13 lessons) |
+| Overall Progress | 23% (3/13 lessons) |
 | Current Topic | State and Rendering |
-| Current Lesson | 2 — Updating Lists and Calculating Values |
+| Current Lesson | 3 — Editing Tasks in a Modal |
 | Last Update | 2026-12-10 |
 
 ## Progress by Topic
@@ -24,10 +24,10 @@
 ### Topic 1: State and Rendering
 
 - [x] Lesson 1 — From Interaction to Rendering
-- [ ] Lesson 2 — Updating Lists and Calculating Values
+- [x] Lesson 2 — Updating Lists and Calculating Values
 - [ ] Lesson 3 — Editing Tasks in a Modal
 
-**Status:** 33% (1/3 lessons)
+**Status:** 67% (2/3 lessons)
 
 ### Topic 2: References and Synchronization
 
@@ -60,19 +60,19 @@
 | 2026-11-21 | All | 0–12 | Plan approved | Core course approved with Windows preparation, one evolving task manager, and a gradual fake API in a separate module within the same repository. No lessons completed. |
 | 2026-12-10 | Environment Preparation | 0 | Completed | Marked complete at the student's request. Node.js and npm were verified in the workspace; running the React project was not confirmed. |
 | 2026-12-10 | Environment Preparation | 0 | Reopened | Completion was removed at the student's request. The full React project setup and verification are pending. |
-| 2026-12-10 | Environment Preparation | 0 | Completed | The student explicitly confirmed completion. The Vite React project and its initial files are present. |
-
+| 2026-12-10 | Environment Preparation | 0 | Completed | The student explicitly confirmed completion. The Vite React project and its initial files are present. | 
 | 2026-12-10 | State and Rendering | 1 | Completed | Explicitly completed at the student's request. Lesson and follow-up explanations saved; independent exercise execution was not verified. |
+| 2026-12-10 | State and Rendering | 2 | Completed | Explicitly completed at the student's request; lesson snapshot saved. Independent exercise execution was not verified. |
 
 ## Next Lesson
 
 | Property | Value |
 |----------|-------|
 | Topic | State and Rendering |
-| Lesson | 2 — Updating Lists and Calculating Values |
+| Lesson | 3 — Editing Tasks in a Modal |
 | Estimated Duration | About 30–60 minutes |
-| Prerequisites | Task addition and state/rendering concepts from Lesson 1 |
-| Expected Evidence | The student can complete, remove, and filter tasks without mutation and distinguish stored state from derived values. |
+| Prerequisites | Immutable task updates and derived values from Lesson 2 |
+| Expected Evidence | The student can edit a local draft, save or cancel, and explain when form state is preserved or reset. |
 
 ## Student Notes
 
@@ -98,7 +98,7 @@
 ## Recommended Next Steps
 
 1. Start the Vite development server for the existing React project.
-2. Continue with Lesson 2: immutable list updates, functional setters, and derived values.
+2. Continue with Lesson 3: editing tasks in a modal with deliberate draft state ownership.
 
 ## Future Enhancements
 

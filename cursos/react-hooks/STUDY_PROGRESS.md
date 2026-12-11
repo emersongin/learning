@@ -1,16 +1,16 @@
 # Study Progress: React Hooks in Practice
 
-**Plan Created:** 2026-11-21  
-**Student:** Andrey  
+**Plan Created:** 2026-11-21
+**Student:** Andrey
 **Started:** 2026-12-10
 
 ## Current Status
 
 | Metric | Value |
 |--------|-------|
-| Overall Progress | 23% (3/13 lessons) |
-| Current Topic | State and Rendering |
-| Current Lesson | 3 — Editing Tasks in a Modal |
+| Overall Progress | 31% (4/13 lessons) |
+| Current Topic | References and Synchronization |
+| Current Lesson | 4 — Keeping References Between Renders |
 | Last Update | 2026-12-10 |
 
 ## Progress by Topic
@@ -25,9 +25,9 @@
 
 - [x] Lesson 1 — From Interaction to Rendering
 - [x] Lesson 2 — Updating Lists and Calculating Values
-- [ ] Lesson 3 — Editing Tasks in a Modal
+- [x] Lesson 3 — Editing Tasks in a Modal
 
-**Status:** 67% (2/3 lessons)
+**Status:** 100% (3/3 lessons)
 
 ### Topic 2: References and Synchronization
 
@@ -60,19 +60,20 @@
 | 2026-11-21 | All | 0–12 | Plan approved | Core course approved with Windows preparation, one evolving task manager, and a gradual fake API in a separate module within the same repository. No lessons completed. |
 | 2026-12-10 | Environment Preparation | 0 | Completed | Marked complete at the student's request. Node.js and npm were verified in the workspace; running the React project was not confirmed. |
 | 2026-12-10 | Environment Preparation | 0 | Reopened | Completion was removed at the student's request. The full React project setup and verification are pending. |
-| 2026-12-10 | Environment Preparation | 0 | Completed | The student explicitly confirmed completion. The Vite React project and its initial files are present. | 
+| 2026-12-10 | Environment Preparation | 0 | Completed | The student explicitly confirmed completion. The Vite React project and its initial files are present. |
 | 2026-12-10 | State and Rendering | 1 | Completed | Explicitly completed at the student's request. Lesson and follow-up explanations saved; independent exercise execution was not verified. |
 | 2026-12-10 | State and Rendering | 2 | Completed | Explicitly completed at the student's request; lesson snapshot saved. Independent exercise execution was not verified. |
+| 2026-12-10 | State and Rendering | 3 | Completed | Explicitly completed at the student's request; lesson snapshot saved. Independent exercise execution was not verified. |
 
 ## Next Lesson
 
 | Property | Value |
 |----------|-------|
-| Topic | State and Rendering |
-| Lesson | 3 — Editing Tasks in a Modal |
+| Topic | References and Synchronization |
+| Lesson | 4 — Keeping References Between Renders |
 | Estimated Duration | About 30–60 minutes |
-| Prerequisites | Immutable task updates and derived values from Lesson 2 |
-| Expected Evidence | The student can edit a local draft, save or cancel, and explain when form state is preserved or reset. |
+| Prerequisites | Controlled forms and component identity from Lesson 3 |
+| Expected Evidence | The student can focus a field from an interaction and distinguish state, refs, and synchronization. |
 
 ## Student Notes
 
@@ -98,7 +99,7 @@
 ## Recommended Next Steps
 
 1. Start the Vite development server for the existing React project.
-2. Continue with Lesson 3: editing tasks in a modal with deliberate draft state ownership.
+2. Continue with Lesson 4: persistent references and focusing fields from user interactions.
 
 ## Future Enhancements
 
